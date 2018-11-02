@@ -1,0 +1,22 @@
+{
+    "name": "unity-dark",
+    "displayName": "Unity Dark",
+    "description": "",
+    "version": "0.0.1",
+    "publisher": "funkjedi",
+    "engines": {
+        "vscode": "^1.28.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Unity Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Unity Dark-color-theme.json"
+            }
+        ]
+    }
+}
