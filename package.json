@@ -20,6 +20,10 @@
             {
                 "command": "extension.spellCheck",
                 "title": "Spell Check"
+            },
+            {
+                "command": "extension.copyCodeReference",
+                "title": "Local linker: Copy link to selection"
             }
         ],
         "themes": [
