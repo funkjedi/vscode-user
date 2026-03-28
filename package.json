@@ -47,5 +47,8 @@
     },
     "dependencies": {
         "yandex-speller": "^3.0.0"
+    },
+    "__metadata": {
+        "size": 60880741
     }
 }
